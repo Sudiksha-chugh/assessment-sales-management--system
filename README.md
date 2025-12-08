@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sales Management System - Backend
 
 ## Setup
@@ -33,3 +34,6 @@ Query Parameters:
 
 ### GET /api/filter-options
 Returns available filter options from dataset
+=======
+# assessment1
+>>>>>>> 00ae85eae1a8774140ccab8a31c9daf8d339a824
