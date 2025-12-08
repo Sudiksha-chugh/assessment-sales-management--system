@@ -146,3 +146,4 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 >>>>>>> 00ae85eae1a8774140ccab8a31c9daf8d339a824
+backend/data/sales_data.csv
